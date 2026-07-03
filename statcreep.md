@@ -77,7 +77,7 @@ Let's go through each of the changes over the years for BST, Atk, Spd, Def, and 
 
 Powercreep includes the inevitable increase of stat values, creating a "need" for obtaining the most recent units to maintain a competitive edge for those who play PvP modes like Summoner Duels and Arena. Here's what the distributions of base stat totals (BST, sum of a unit's HP, attack, speed, defense, resistance) look like over the game's versions.
 
-![BST Distributions by Major Version](/assets/statcreep/bstmajorver.png "BST Distributions by Major Version")
+![BST Distributions by Major Version](../assets/statcreep/bstmajorver.png "BST Distributions by Major Version")
 
 It seems that since the first game version, it is quite clear that the distributions have been steadily increasing in values since the game's launch. But by how much? A quick regression test gave an intercept of 146.716 and a coefficient of 5.119, indicating an average BST growth of around 5 per major game version.
 
@@ -85,7 +85,7 @@ It seems that since the first game version, it is quite clear that the distribut
 
 Here's the stat distubtions for HP by major version.
 
-![HP Distributions by Major Version](/assets/statcreep/hpmajorver.png "HP Distributions by Major Version")
+![HP Distributions by Major Version](../assets/statcreep/hpmajorver.png "HP Distributions by Major Version")
 
 A quick glance and we can see that there isn't a clear trend between these distributions. The degree of variation can differ greatly between some versions, and there's a lot of overlap as well. All of this indicates that this is a weak feature to use if we're trying to classify a unit by major version based on stats.
 
@@ -95,4 +95,4 @@ Additionally, some of these outliers are easily identifiable by their values (e.
 
 Let's repeat the same for Attack.
 
-![Attack Distributions by Major Version](/assets/statcreep/atkmajorver.png "Attack Distributions by Major Version")
+![Attack Distributions by Major Version](../assets/statcreep/atkmajorver.png "Attack Distributions by Major Version")
