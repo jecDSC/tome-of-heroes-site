@@ -6,7 +6,7 @@ nav_order: 1"
 
 <h1 style="color:oklch(0.7301 0.1788 91.23)">Welcome to TOME OF HEROES!</h1>
 
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+<div style="display: flex; justify-content: start; align-items: center; gap: 10px;">
   <div style="flex: 1; padding: 10px; border-radius: 5px;">
     <p>Here you can access cleaned, analysis-ready datasets of all units in Fire Emblem Heroes, as well as a few bits of exploration done by me.</p>
   </div>
@@ -19,8 +19,8 @@ nav_order: 1"
 
 <h2 style="color:oklch(0.7301 0.1788 91.23)">DATASET</h2>
 
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
-  <div style="flex: 1; padding: 10px;">
+<div style="display: flex; justify-content: start; align-items: center; gap: 10px;">
+  <div style="flex: 1; padding: 10px; border-radius: 5px;">
     <img src="https://static.wikia.nocookie.net/fireemblem/images/5/5e/Linhardt_hevrings_heir_pop03.png" alt="Linhardt: Hevring's Heir">
   </div>
   <div style="flex: 1; padding: 10px; border-radius: 5px;">
@@ -35,7 +35,7 @@ nav_order: 1"
 {: .new }
 A Study in Speed Ceiling Breaks is available now!
 
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+<div style="display: flex; justify-content: start; align-items: center; gap: 10px;">
 
   <div style="flex: 1; padding: 10px; border-radius: 5px;">
     <p>I've had burning questions about Fire Emblem Heroes for years. You can take a look at my efforts to explore these questions using my dataset here.</p>
