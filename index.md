@@ -20,7 +20,7 @@ nav_order: 1"
 <h2 style="color:oklch(0.7301 0.1788 91.23)">DATASET</h2>
 
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
-  <div style="flex: 1; padding: 10px; border-radius: 5px;">
+  <div style="flex: 1; padding: 10px;">
     <img src="https://static.wikia.nocookie.net/fireemblem/images/5/5e/Linhardt_hevrings_heir_pop03.png" alt="Linhardt: Hevring's Heir">
   </div>
   <div style="flex: 1; padding: 10px; border-radius: 5px;">
@@ -31,6 +31,9 @@ nav_order: 1"
 ---
 
 <h2 style="color:oklch(0.7301 0.1788 91.23)">STUDIES</h2>
+
+{: .new }
+A Study in Speed Ceiling Breaks is available now!
 
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
 

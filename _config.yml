@@ -8,3 +8,8 @@ aux_links:
   Repo: https://github.com/jecDSC/tome-of-heroes-site
 
 color_scheme: dark
+
+callouts:
+  new:
+    title: New
+    color: green
