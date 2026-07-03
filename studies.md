@@ -7,8 +7,4 @@ nav_order: 2
 
 # Studies
 
-Reference notes and analysis for Tome of Heroes.
-
-## Pages
-
-- [Stat Creep](statcreep.md)
+Here you can find various studies I've done using my dataset. Some of these were burning questions I've had for years.
