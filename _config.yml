@@ -5,7 +5,8 @@ theme: just-the-docs
 url: https://jecDSC.github.io/
 
 aux_links:
-  Repo: https://github.com/jecDSC/tome-of-heroes-site
+  Site Repo: https://github.com/jecDSC/tome-of-heroes-site
+  Tome of Heroes Repo: https://github.com/jecDSC/tome-of-heroes
 
 color_scheme: dark
 
