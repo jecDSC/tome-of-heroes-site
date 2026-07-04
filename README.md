@@ -35,9 +35,6 @@ You can access the dataset [at Kaggle!](https://www.kaggle.com/datasets/snoufoxx
 
 <h2 style="color:oklch(0.7301 0.1788 91.23)">STUDIES</h2>
 
-{: .new }
-A Study in Speed Ceiling Breaks is available now!
-
 <div style="display: flex; justify-content: start; align-items: center; gap: 10px;">
 
   <div style="flex: 1; padding: 10px; border-radius: 5px;">
